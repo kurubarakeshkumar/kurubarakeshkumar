@@ -7,7 +7,7 @@
 
 | 🔥 Current Streak | 🏆 Longest Streak | 📅 Streak Since | ✅ Total Days Active |
 |:---:|:---:|:---:|:---:|
-| **1 days** | **171 days** | 2026-12-04 | 172 days |
+| **2 days** | **171 days** | 2026-12-04 | 173 days |
 
-> 🤖 Auto-updated daily at 11:45 PM IST &nbsp;•&nbsp; Last check-in: `2026-12-04`
+> 🤖 Auto-updated daily at 11:45 PM IST &nbsp;•&nbsp; Last check-in: `2026-12-05`
 <!-- STREAK_END -->
